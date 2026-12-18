@@ -1,29 +1,193 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
     <head>
         <meta charset="UTF-8" />
-        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+        <meta name="theme-color" content="#080808" />
+
+        <meta
+            name="description"
+            content="DIFFERENCE — An experimental interactive typography experience."
+        />
+
+        <title>DIFFERENCE — Beyond the Ordinary</title>
+
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+            rel="stylesheet"
+        />
+
         <link rel="stylesheet" href="./assets/css/style.css" />
-        <title>Project</title>
     </head>
 
     <body>
-        <div class="box">
-            <h1>Lorem Title</h1>
+        <!-- PRELOADER -->
+        <div class="preloader">
+            <div class="preloader-inner">
+                <span class="preloader-label">INITIALIZING EXPERIENCE</span>
 
-            <p>
-                Lorem, ipsum dolor sit amet consectetur adipisicing elit. Voluptatum perspiciatis dolorem nihil quidem
-                quod maiores incidunt assumenda, quis cum, consequatur voluptatem hic, tempora enim repellendus facere.
-                Vitae neque reiciendis placeat, ipsam unde blanditiis praesentium id eum enim aliquam, labore est
-                assumenda beatae perspiciatis, aliquid illo exercitationem. Laborum, harum maxime iste nam inventore ex
-                excepturi aut dicta debitis, ea, nisi illum doloremque fugit accusamus. Saepe dolore aliquid tempora a
-                velit vel rerum doloribus rem reprehenderit ea perferendis, quasi aspernatur nemo officiis recusandae
-                dignissimos debitis suscipit amet maiores molestias incidunt, quod accusamus tempore! Dolor eos
-                recusandae, expedita dignissimos iure est repellendus obcaecati?
-            </p>
+                <div class="preloader-counter">
+                    <span class="counter-value">000</span>
+                    <span>%</span>
+                </div>
+
+                <div class="preloader-line">
+                    <span></span>
+                </div>
+            </div>
         </div>
 
-        <script src="./assets/js/main.js"></script>
+        <!-- WEBGL BACKGROUND -->
+        <div class="webgl-container">
+            <canvas id="webgl"></canvas>
+        </div>
+
+        <!-- CUSTOM CURSOR -->
+        <div class="cursor">
+            <div class="cursor-dot"></div>
+            <div class="cursor-outline"></div>
+            <span class="cursor-label">EXPLORE</span>
+        </div>
+
+        <!-- MAIN CONTENT -->
+        <main class="site-wrapper">
+            <!-- NAVIGATION -->
+            <header class="header">
+                <a href="#" class="logo">
+                    <span class="logo-symbol">D/</span>
+                    <span class="logo-text">DIFFERENCE STUDIO</span>
+                </a>
+
+                <div class="header-center">
+                    <span>INDEPENDENT CREATIVE EXPERIMENT</span>
+                </div>
+
+                <button class="menu-toggle" aria-label="Open navigation">
+                    <span></span>
+                    <span></span>
+                </button>
+            </header>
+
+            <!-- HERO -->
+            <section class="hero">
+                <div class="hero-top">
+                    <span class="section-index"> [ EXPERIMENT — 001 ] </span>
+
+                    <span class="hero-description">
+                        AN EXPLORATION OF
+                        <br />
+                        TYPE / MOTION / PERCEPTION
+                    </span>
+                </div>
+
+                <!-- MAIN TYPOGRAPHY -->
+                <div class="hero-title">
+                    <div class="title-line">
+                        <h1 class="split-title">NOTHING</h1>
+                    </div>
+
+                    <div class="title-line title-line-middle">
+                        <h1 class="split-title">STAYS</h1>
+                        <span class="title-decoration">01 — 03</span>
+                    </div>
+
+                    <div class="title-line">
+                        <h1 class="split-title interactive-title">
+                            THE SAME<span class="title-dot">.</span>
+                        </h1>
+                    </div>
+                </div>
+
+                <!-- HERO FOOTER -->
+                <div class="hero-bottom">
+                    <div class="hero-bottom-left">
+                        <span class="status-dot"></span>
+                        <span>INTERACTIVE EXPERIENCE</span>
+                    </div>
+
+                    <div class="hero-bottom-center">
+                        MOVE YOUR CURSOR
+                        <br />
+                        AND FEEL THE DIFFERENCE
+                    </div>
+
+                    <div class="hero-bottom-right">
+                        <span>SCROLL TO EXPLORE</span>
+                        <span class="scroll-arrow">↓</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SECOND SECTION -->
+            <section class="manifesto">
+                <div class="manifesto-label">
+                    <span>[ 002 — THE IDEA ]</span>
+                </div>
+
+                <div class="manifesto-content">
+                    <h2 class="manifesto-title">
+                        EVERYTHING
+                        <br />
+                        IS A MATTER
+                        <br />
+                        OF <span class="outline-text">PERSPECTIVE.</span>
+                    </h2>
+
+                    <p class="manifesto-description">
+                        A different perspective changes everything. Explore the
+                        boundaries between typography, movement and digital
+                        interaction.
+                    </p>
+                </div>
+            </section>
+
+            <!-- FINAL SECTION -->
+            <section class="final-section">
+                <span class="final-label"> [ END OF EXPERIMENT ] </span>
+
+                <h2 class="final-title">
+                    BEYOND
+                    <br />
+                    ORDINARY<span>.</span>
+                </h2>
+
+                <span class="final-caption">
+                    THERE IS ALWAYS ANOTHER WAY TO SEE IT.
+                </span>
+            </section>
+
+            <!-- FOOTER -->
+            <footer class="footer">
+                <span>DIFFERENCE STUDIO © 2026</span>
+
+                <span>DESIGNED TO BE EXPERIENCED.</span>
+
+                <a href="#">BACK TO TOP ↑</a>
+            </footer>
+        </main>
+
+        <!-- GSAP -->
+        <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+
+        <!-- GSAP Plugins -->
+        <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js"></script>
+
+        <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+
+        <!-- Three.js -->
+        <script type="importmap">
+            {
+                "imports": {
+                    "three": "https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.module.js"
+                }
+            }
+        </script>
+
+        <!-- APPLICATION -->
+        <script type="module" src="./assets/js/main.js"></script>
     </body>
 </html>
