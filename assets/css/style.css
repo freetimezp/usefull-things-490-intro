@@ -62,14 +62,15 @@ button {
 
 body::before {
     content: "";
-    position: fixed;
+    position: absolute;
     inset: 0;
-    z-index: 10;
+    z-index: 100;
     pointer-events: none;
 
-    opacity: 0.055;
+    opacity: 0.075;
 
-    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.95' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.8'/%3E%3C/svg%3E");
+    background: url(../images/bg.jpg) center center / cover no-repeat;
+    background-attachment: fixed;
 }
 
 body::after {
@@ -729,6 +730,10 @@ body.cursor-active .cursor-label {
 @media (max-width: 600px) {
     body {
         cursor: auto;
+    }
+
+    body::before {
+        background-position: 60% center;
     }
 
     .site-wrapper {
