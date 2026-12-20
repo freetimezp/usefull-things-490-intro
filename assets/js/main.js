@@ -44,6 +44,7 @@ const DOM = {
 
     titleLines: document.querySelectorAll(".title-line"),
     titleElements: document.querySelectorAll(".split-title"),
+    titleDecor: document.querySelector(".title-decoration"),
 
     heroTop: document.querySelector(".hero-top"),
     heroBottom: document.querySelector(".hero-bottom"),
@@ -233,7 +234,7 @@ function initHeroAnimation() {
         visibility: "visible",
     });
 
-    gsap.set([DOM.header, DOM.heroTop, DOM.heroBottom], {
+    gsap.set([DOM.header, DOM.heroTop, DOM.heroBottom, DOM.titleDecor], {
         y: 25,
         opacity: 0,
     });
@@ -282,13 +283,23 @@ function initHeroAnimation() {
     });
 
     timeline.to(
+        DOM.titleDecor,
+        {
+            y: 0,
+            opacity: 1,
+            duration: 0.6,
+        },
+        "-=0.5",
+    );
+
+    timeline.to(
         DOM.heroBottom,
         {
             y: 0,
             opacity: 1,
             duration: 0.8,
         },
-        "-=0.5",
+        "-=0.55",
     );
 }
 
