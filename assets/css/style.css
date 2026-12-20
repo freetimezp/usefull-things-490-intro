@@ -653,7 +653,7 @@ body.cursor-active .cursor-label {
 }
 
 .footer a {
-    color: var(--fg);
+    color: var(--muted);
     transition: opacity 0.3s;
 }
 

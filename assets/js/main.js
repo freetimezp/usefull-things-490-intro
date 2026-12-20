@@ -535,7 +535,7 @@ function initScrollAnimations() {
     }
 
     if (DOM.footer) {
-        gsap.from(DOM.footer.children, {
+        gsap.from(DOM.footer, {
             y: 20,
             opacity: 0,
 
@@ -555,7 +555,7 @@ function initScrollAnimations() {
    BACK TO TOP
 ========================================= */
 
-const backToTop = document.querySelector('.footer a[href="#"]');
+const backToTop = document.querySelector(".footer a");
 
 backToTop?.addEventListener("click", (event) => {
     event.preventDefault();
