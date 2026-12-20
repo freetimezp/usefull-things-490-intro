@@ -458,6 +458,8 @@ body.cursor-active .cursor-label {
 }
 
 .title-dot {
+    display: inline-block;
+    margin-right: 15px;
     color: #777;
 }
 
